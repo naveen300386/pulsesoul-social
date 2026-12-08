@@ -1315,3 +1315,4 @@
 {"platform": "telegram", "post_id": "a04", "slot": "20:00", "weekday": "Mon", "posted_at": "2026-12-07T20:04+05:30", "ref": "telegram message 228", "engagement": null}
 {"platform": "facebook", "post_id": "a15", "slot": "09:00", "weekday": "Tue", "posted_at": "2026-12-08T09:02+05:30", "ref": "https://facebook.com/1272833339242313_122152942071389902", "engagement": null}
 {"platform": "telegram", "post_id": "a05", "slot": "11:00", "weekday": "Tue", "posted_at": "2026-12-08T11:02+05:30", "ref": "telegram message 229", "engagement": null}
+{"platform": "instagram", "post_id": "a06", "slot": "12:00", "weekday": "Tue", "posted_at": "2026-12-08T12:03+05:30", "ref": "https://www.instagram.com/p/18105953879553929", "engagement": null}
