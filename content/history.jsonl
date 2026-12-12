@@ -1354,3 +1354,4 @@
 {"platform": "bluesky", "post_id": "a04", "slot": "18:00", "weekday": "Fri", "posted_at": "2026-12-11T18:00+05:30", "ref": "https://bsky.app/profile/pulsesoulreal.bsky.social/post/3n4ffhdp74e26", "engagement": null}
 {"platform": "mastodon", "post_id": "a07", "slot": "19:00", "weekday": "Fri", "posted_at": "2026-12-11T19:00+05:30", "ref": "https://mastodon.social/@pulsesoul/117767918389722864", "engagement": null}
 {"platform": "linkedin", "post_id": "a13", "slot": "09:00", "weekday": "Sat", "posted_at": "2026-12-12T09:00+05:30", "ref": "queued in feed.xml for the PulseSoul Page", "engagement": null}
+{"platform": "facebook", "post_id": "l03", "slot": "11:00", "weekday": "Sat", "posted_at": "2026-12-12T11:00+05:30", "ref": "https://facebook.com/1272833339242313_122153970921389902", "engagement": null}
