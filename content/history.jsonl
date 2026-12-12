@@ -1362,3 +1362,4 @@
 {"platform": "mastodon", "post_id": "a08", "slot": "17:00", "weekday": "Sat", "posted_at": "2026-12-12T17:03+05:30", "ref": "https://mastodon.social/@pulsesoul/117773120664675457", "engagement": null}
 {"platform": "instagram", "post_id": "a13", "slot": "18:00", "weekday": "Sat", "posted_at": "2026-12-12T18:03+05:30", "ref": "https://www.instagram.com/p/17887915698527402", "engagement": null}
 {"platform": "telegram", "post_id": "a12", "slot": "19:00", "weekday": "Sat", "posted_at": "2026-12-12T19:03+05:30", "ref": "telegram message 236", "engagement": null}
+{"platform": "facebook", "post_id": "l04", "slot": "20:00", "weekday": "Sat", "posted_at": "2026-12-12T20:04+05:30", "ref": "https://facebook.com/1272833339242313_122154053079389902", "engagement": null}
