@@ -1365,3 +1365,4 @@
 {"platform": "facebook", "post_id": "l04", "slot": "20:00", "weekday": "Sat", "posted_at": "2026-12-12T20:04+05:30", "ref": "https://facebook.com/1272833339242313_122154053079389902", "engagement": null}
 {"platform": "bluesky", "post_id": "a06", "slot": "21:00", "weekday": "Sat", "posted_at": "2026-12-12T21:04+05:30", "ref": "https://bsky.app/profile/pulsesoulreal.bsky.social/post/3n4ia7g3gcl2v", "engagement": null}
 {"platform": "pinterest", "post_id": "l01", "slot": "21:00", "weekday": "Sat", "posted_at": "2026-12-12T21:04+05:30", "ref": "FAILED: pinterest pin -> HTTP 401: {\"code\":2,\"message\":\"Authentication failed.\",\"status\":\"failure\"}", "engagement": null}
+{"platform": "facebook", "post_id": "l05", "slot": "11:00", "weekday": "Sun", "posted_at": "2026-12-13T11:01+05:30", "ref": "https://facebook.com/1272833339242313_122154161901389902", "engagement": null}
