@@ -1375,3 +1375,4 @@
 {"platform": "facebook", "post_id": "l06", "slot": "09:00", "weekday": "Mon", "posted_at": "2026-12-14T09:03+05:30", "ref": "https://facebook.com/1272833339242313_122154352587389902", "engagement": null}
 {"platform": "instagram", "post_id": "a15", "slot": "12:00", "weekday": "Mon", "posted_at": "2026-12-14T13:20+05:30", "ref": "https://www.instagram.com/p/17868683916692923", "engagement": null}
 {"platform": "mastodon", "post_id": "a10", "slot": "13:00", "weekday": "Mon", "posted_at": "2026-12-14T13:20+05:30", "ref": "https://mastodon.social/@pulsesoul/117783570054452423", "engagement": null}
+{"platform": "pinterest", "post_id": "l03", "slot": "15:00", "weekday": "Mon", "posted_at": "2026-12-14T15:00+05:30", "ref": "FAILED: pinterest pin -> HTTP 401: {\"code\":2,\"message\":\"Authentication failed.\",\"status\":\"failure\"}", "engagement": null}
