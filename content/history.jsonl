@@ -1420,3 +1420,4 @@
 {"platform": "facebook", "post_id": "a06", "slot": "21:00", "weekday": "Thu", "posted_at": "2026-12-17T21:04+05:30", "ref": "https://facebook.com/1272833339242313_122155205451389902", "engagement": null}
 {"platform": "bluesky", "post_id": "a15", "slot": "21:00", "weekday": "Thu", "posted_at": "2026-12-17T21:04+05:30", "ref": "https://bsky.app/profile/pulsesoulreal.bsky.social/post/3n4usl7lcgw2q", "engagement": null}
 {"platform": "facebook", "post_id": "a07", "slot": "09:00", "weekday": "Fri", "posted_at": "2026-12-18T09:01+05:30", "ref": "https://facebook.com/1272833339242313_122155342623389902", "engagement": null}
+{"platform": "telegram", "post_id": "l04", "slot": "11:00", "weekday": "Fri", "posted_at": "2026-12-18T11:01+05:30", "ref": "telegram message 246", "engagement": null}
