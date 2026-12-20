@@ -1449,3 +1449,4 @@
 {"platform": "pinterest", "post_id": "a03", "slot": "15:00", "weekday": "Sun", "posted_at": "2026-12-20T15:03+05:30", "ref": "FAILED: pinterest pin -> HTTP 401: {\"code\":2,\"message\":\"Authentication failed.\",\"status\":\"failure\"}", "engagement": null}
 {"platform": "bluesky", "post_id": "l02", "slot": "16:00", "weekday": "Sun", "posted_at": "2026-12-20T16:04+05:30", "ref": "https://bsky.app/profile/pulsesoulreal.bsky.social/post/3n53t5t5yho2f", "engagement": null}
 {"platform": "mastodon", "post_id": "l03", "slot": "17:00", "weekday": "Sun", "posted_at": "2026-12-20T17:04+05:30", "ref": "https://mastodon.social/@pulsesoul/117818422131009805", "engagement": null}
+{"platform": "telegram", "post_id": "a02", "slot": "19:00", "weekday": "Sun", "posted_at": "2026-12-20T19:04+05:30", "ref": "telegram message 251", "engagement": null}
