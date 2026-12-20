@@ -1446,3 +1446,4 @@
 {"platform": "facebook", "post_id": "a11", "slot": "11:00", "weekday": "Sun", "posted_at": "2026-12-20T11:03+05:30", "ref": "https://facebook.com/1272833339242313_122155807521389902", "engagement": null}
 {"platform": "telegram", "post_id": "l08", "slot": "12:00", "weekday": "Sun", "posted_at": "2026-12-20T12:03+05:30", "ref": "telegram message 250", "engagement": null}
 {"platform": "instagram", "post_id": "a02", "slot": "13:00", "weekday": "Sun", "posted_at": "2026-12-20T13:03+05:30", "ref": "https://www.instagram.com/p/18102767909442092", "engagement": null}
+{"platform": "pinterest", "post_id": "a03", "slot": "15:00", "weekday": "Sun", "posted_at": "2026-12-20T15:03+05:30", "ref": "FAILED: pinterest pin -> HTTP 401: {\"code\":2,\"message\":\"Authentication failed.\",\"status\":\"failure\"}", "engagement": null}
