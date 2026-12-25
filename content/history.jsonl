@@ -1506,3 +1506,4 @@
 {"platform": "telegram", "post_id": "a11", "slot": "11:00", "weekday": "Fri", "posted_at": "2026-12-25T11:02+05:30", "ref": "telegram message 260", "engagement": null}
 {"platform": "instagram", "post_id": "festival:christmas", "slot": "12:00", "weekday": "Fri", "posted_at": "2026-12-25T12:03+05:30", "ref": "https://www.instagram.com/p/17972693565212484", "engagement": null}
 {"platform": "mastodon", "post_id": "a05", "slot": "13:00", "weekday": "Fri", "posted_at": "2026-12-25T13:03+05:30", "ref": "https://mastodon.social/@pulsesoul/117845787093454804", "engagement": null}
+{"platform": "pinterest", "post_id": "a09", "slot": "15:00", "weekday": "Fri", "posted_at": "2026-12-25T15:03+05:30", "ref": "FAILED: pinterest pin -> HTTP 401: {\"code\":2,\"message\":\"Authentication failed.\",\"status\":\"failure\"}", "engagement": null}
