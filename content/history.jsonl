@@ -1505,3 +1505,4 @@
 {"platform": "facebook", "post_id": "festival:christmas", "slot": "09:00", "weekday": "Fri", "posted_at": "2026-12-25T09:02+05:30", "ref": "https://facebook.com/1272833339242313_122157172575389902", "engagement": null}
 {"platform": "telegram", "post_id": "a11", "slot": "11:00", "weekday": "Fri", "posted_at": "2026-12-25T11:02+05:30", "ref": "telegram message 260", "engagement": null}
 {"platform": "instagram", "post_id": "festival:christmas", "slot": "12:00", "weekday": "Fri", "posted_at": "2026-12-25T12:03+05:30", "ref": "https://www.instagram.com/p/17972693565212484", "engagement": null}
+{"platform": "mastodon", "post_id": "a05", "slot": "13:00", "weekday": "Fri", "posted_at": "2026-12-25T13:03+05:30", "ref": "https://mastodon.social/@pulsesoul/117845787093454804", "engagement": null}
