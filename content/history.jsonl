@@ -1565,3 +1565,4 @@
 {"platform": "mastodon", "post_id": "a13", "slot": "13:00", "weekday": "Wed", "posted_at": "2026-12-30T13:04+05:30", "ref": "https://mastodon.social/@pulsesoul/117874104371255671", "engagement": null}
 {"platform": "pinterest", "post_id": "a16", "slot": "15:00", "weekday": "Wed", "posted_at": "2026-12-30T15:00+05:30", "ref": "FAILED: pinterest pin -> HTTP 401: {\"code\":2,\"message\":\"Authentication failed.\",\"status\":\"failure\"}", "engagement": null}
 {"platform": "linkedin", "post_id": "a03", "slot": "16:00", "weekday": "Wed", "posted_at": "2026-12-30T16:00+05:30", "ref": "queued in feed.xml for the PulseSoul Page", "engagement": null}
+{"platform": "bluesky", "post_id": "a15", "slot": "18:00", "weekday": "Wed", "posted_at": "2026-12-30T18:00+05:30", "ref": "https://bsky.app/profile/pulsesoulreal.bsky.social/post/3n5v6d7chvo2m", "engagement": null}
