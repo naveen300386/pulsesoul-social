@@ -1584,3 +1584,4 @@
 {"platform": "facebook", "post_id": "a07", "slot": "21:00", "weekday": "Thu", "posted_at": "2026-12-31T21:04+05:30", "ref": "https://facebook.com/1272833339242313_122158968969389902", "engagement": null}
 {"platform": "bluesky", "post_id": "a18", "slot": "21:00", "weekday": "Thu", "posted_at": "2026-12-31T21:04+05:30", "ref": "https://bsky.app/profile/pulsesoulreal.bsky.social/post/3n5xz2uldyw2z", "engagement": null}
 {"platform": "facebook", "post_id": "festival:newyear", "slot": "09:00", "weekday": "Fri", "posted_at": "2027-01-01T09:00+05:30", "ref": "https://facebook.com/1272833339242313_122159083491389902", "engagement": null}
+{"platform": "telegram", "post_id": "l07", "slot": "11:00", "weekday": "Fri", "posted_at": "2027-01-01T11:00+05:30", "ref": "telegram message 274", "engagement": null}
